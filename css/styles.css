@@ -1,0 +1,117 @@
+@font-face {
+    font-family: "Cinzel";
+    src: url("../fonts/Cinzel-Regular.woff") format("woff");
+}
+
+@font-face {
+    font-family: "Quicksand";
+    src: url("../fonts/Quicksand-Regular.woff") format("woff");
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    background-color: #f7ede2;
+    font-family: "Quicksand", Arial, sans-serif;
+    color: #2f2f2f;
+}
+
+.container {
+    width: 85%;
+    margin: 30px auto;
+    padding: 25px;
+    border: 3px solid #84a59d;
+    background-color: #ffffff;
+}
+
+h1 {
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 4em;
+    background-color: #84a59d;
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 2px solid #52796f;
+    text-align: center;
+}
+
+h2 {
+    font-family: "Cinzel", Georgia, serif;
+    font-size: 3em;
+    color: #52796f;
+    margin: 20px 0 15px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f6bd60;
+}
+
+p {
+    font-size: 2em;
+    line-height: 1.6;
+    margin-top: 15px;
+    padding: 15px;
+    border: 2px solid #f5cac3;
+    background-color: #fdf6f0;
+}
+
+nav {
+    background-color: #f6bd60;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #e5989b;
+    text-align: center;
+}
+
+li {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 15px;
+    background-color: #ffffff;
+    border: 2px solid #84a59d;
+}
+
+a {
+    font-size: 1.8em;
+    color: #355070;
+    text-decoration: none;
+}
+
+h1 a {
+    font-size: 1em;
+    color: #ffffff;
+}
+
+a:visited {
+    color: #6d597a;
+}
+
+a:hover {
+    color: #ffffff;
+    background-color: #e5989b;
+}
+
+img {
+    width: 450px;
+    max-width: 100%;
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    border: 3px solid #84a59d;
+    background-color: #f7ede2;
+}
+
+video {
+    width: 600px;
+    max-width: 100%;
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    border: 3px solid #84a59d;
+    background-color: #f7ede2;
+}
+
+audio {
+    width: 90%;
+    display: block;
+    margin: 25px auto;
+}
